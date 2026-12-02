@@ -4,7 +4,7 @@
 实现并验证静态反馈站点，支持需求/问题、只读处理结果和最新排序，部署 GitHub Pages。
 
 ## Next Step
-下拉标题误触和反馈记录查询已实现并验证，后续按需维护真实反馈记录。
+拾萤 0.1.51 已发布，4 条待处理反馈已修复并回写；系统音量和原始片源连播待用户真机复核。
 
 ## Current Phase
 Complete
@@ -105,3 +105,9 @@ Complete
 ## Errors Encountered
 | Error | Resolution |
 |-------|------------|
+
+### Phase 16: 2026-12-02 pending Firepick feedback
+- [x] Sync and identify four pending playback reports
+- [x] Inspect owning project and implement verified fixes
+- [x] Run relevant checks and record accurate feedback outcomes
+- **Status:** complete
