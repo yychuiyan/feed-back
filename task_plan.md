@@ -105,6 +105,7 @@ Complete
 ## Errors Encountered
 | Error | Resolution |
 |-------|------------|
+| 独立 Swift 夹具缺少协议；GitHub 发布短 SHA 目标被拒绝 | 补齐 Equatable/Sendable 后对照验证通过；使用完整提交 SHA 成功发布 |
 
 ### Phase 16: 2026-12-02 pending Firepick feedback
 - [x] Sync and identify four pending playback reports
