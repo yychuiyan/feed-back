@@ -7,7 +7,7 @@
 拾萤 0.1.51 已发布，4 条待处理反馈已修复并回写；系统音量和原始片源连播待用户真机复核。
 
 ## Current Phase
-Complete
+Phase 17
 
 ## Phases
 
@@ -112,3 +112,9 @@ Complete
 - [x] Inspect owning project and implement verified fixes
 - [x] Run relevant checks and record accurate feedback outcomes
 - **Status:** complete
+
+### Phase 17: 2026-12-11 pending Firepick feedback
+- [x] Sync feedback and inspect two attached screenshots
+- [x] Fix filtering and source detection with regression checks
+- [ ] Build, publish and update feedback outcomes accurately
+- **Status:** in_progress
