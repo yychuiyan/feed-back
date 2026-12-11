@@ -4,10 +4,10 @@
 实现并验证静态反馈站点，支持需求/问题、只读处理结果和最新排序，部署 GitHub Pages。
 
 ## Next Step
-拾萤 0.1.51 已发布，4 条待处理反馈已修复并回写；系统音量和原始片源连播待用户真机复核。
+拾萤 0.1.52 已发布；本轮2条反馈已回写，线上待处理为0。原反馈设备和《光阴之外》第42集线路切换待真机复核。
 
 ## Current Phase
-Phase 17
+Complete
 
 ## Phases
 
@@ -116,5 +116,5 @@ Phase 17
 ### Phase 17: 2026-12-11 pending Firepick feedback
 - [x] Sync feedback and inspect two attached screenshots
 - [x] Fix filtering and source detection with regression checks
-- [ ] Build, publish and update feedback outcomes accurately
-- **Status:** in_progress
+- [x] Build, publish and update feedback outcomes accurately
+- **Status:** complete
