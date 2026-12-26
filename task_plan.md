@@ -4,7 +4,7 @@
 实现并验证静态反馈站点，支持需求/问题、只读处理结果和最新排序，部署 GitHub Pages。
 
 ## Next Step
-拾萤 0.1.52 已发布；本轮2条反馈已回写，线上待处理为0。原反馈设备和《光阴之外》第42集线路切换待真机复核。
+拾萤 0.1.53 已发布；本轮1条反馈已回写，线上待处理为0。点播页历史优先、源刷新后手动下拉才重载、搜索即时使用新采集源均已完成验证。
 
 ## Current Phase
 Complete
@@ -117,4 +117,12 @@ Complete
 - [x] Sync feedback and inspect two attached screenshots
 - [x] Fix filtering and source detection with regression checks
 - [x] Build, publish and update feedback outcomes accurately
+- **Status:** complete
+
+### Phase 18: 2026-12-26 browse history and source refresh
+- [x] Preserve prior browse data and show it before the next source-interface refresh
+- [x] Show poster placeholders only when no history exists
+- [x] Refresh collection sources automatically while keeping the list until manual pull-to-refresh
+- [x] Use refreshed sources for search and manual refresh
+- [x] Test, publish 0.1.53 and update the production feedback record
 - **Status:** complete
