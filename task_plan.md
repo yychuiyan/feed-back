@@ -4,7 +4,7 @@
 实现并验证静态反馈站点，支持需求/问题、只读处理结果和最新排序，部署 GitHub Pages。
 
 ## Next Step
-拾萤 0.1.53 已发布；本轮1条反馈已回写，线上待处理为0。点播页历史优先、源刷新后手动下拉才重载、搜索即时使用新采集源均已完成验证。
+拾萤 0.1.54 已发布；本轮2条反馈已回写，线上待处理为0。收藏元数据自动刷新、跨线路恢复到最新观看集数与进度、收藏页同步更新集数均已完成验证。
 
 ## Current Phase
 Complete
@@ -125,4 +125,11 @@ Complete
 - [x] Refresh collection sources automatically while keeping the list until manual pull-to-refresh
 - [x] Use refreshed sources for search and manual refresh
 - [x] Test, publish 0.1.53 and update the production feedback record
+- **Status:** complete
+
+### Phase 19: 2026-12-27 favorites metadata and watch resume
+- [x] Refresh favorite rows from their current detail metadata and persist updates
+- [x] Keep favorites, detail metadata, and history snapshots synchronized
+- [x] Resume from the newest programme-level watch record across provider/VOD ids
+- [x] Add regression tests, build, publish 0.1.54 and resolve both production reports
 - **Status:** complete
